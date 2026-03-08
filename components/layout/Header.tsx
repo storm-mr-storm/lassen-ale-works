@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { MenuIcon, XIcon } from "@/components/ui/icons";
-import { logoWide } from "@/lib/images";
+import { logoIcon } from "@/lib/images";
 import { navLinks } from "@/lib/data";
 
 export default function Header() {
@@ -17,11 +17,11 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex-shrink-0">
             <Image
-              src={logoWide}
+              src={logoIcon}
               alt="Lassen Ale Works"
-              width={84}
-              height={36}
-              className="h-9 w-auto object-contain"
+              width={44}
+              height={44}
+              className="size-11 object-contain"
               unoptimized
             />
           </Link>

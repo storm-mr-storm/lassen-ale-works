@@ -46,18 +46,19 @@ function MenuHero() {
   );
 }
 
-// ─── Section: Menu Widget Placeholder ─────────────────────────────────────────
-// This section is reserved for a third-party menu widget (e.g. Toast, BentoBox).
-// Replace the inner div with the widget embed code when ready.
+// ─── Section: Menu Widget (Untappd) ───────────────────────────────────────────
 function MenuWidget() {
   return (
     <section id="menu-widget" className="bg-white px-5 lg:px-16 py-16 lg:py-28">
       <div className="max-w-[1280px] mx-auto">
-        {/* ── THIRD-PARTY MENU WIDGET ──────────────────────────────────────────
-            Drop your menu widget embed code here.
-            Example: Toast, BentoBox, Square, etc.
-        ─────────────────────────────────────────────────────────────────────── */}
-        <div className="w-full min-h-[600px] lg:min-h-[1200px]" />
+        <iframe
+          src="https://business.untappd.com/embeds/iframes/39718/154371"
+          width="100%"
+          height="900"
+          style={{ border: 0 }}
+          loading="lazy"
+          title="Lassen Ale Works Menu"
+        />
       </div>
     </section>
   );
