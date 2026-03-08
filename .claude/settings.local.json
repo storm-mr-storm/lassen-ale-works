@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias=\"@/*\" --no-git --yes)",
+      "Bash(npm init -y)",
+      "Bash(npm pkg set name=\"lassen-ale-works\")",
+      "Bash(npm install next@latest react@latest react-dom@latest)",
+      "Bash(npm install -D typescript @types/node @types/react @types/react-dom tailwindcss postcss autoprefixer eslint eslint-config-next)",
+      "Bash(npx tailwindcss init -p)",
+      "Bash(node -e \"console.log\\(require\\(''/Users/matthewstorm/Dev/LAW/node_modules/next/package.json''\\).version\\)\")",
+      "Bash(npm install -D @tailwindcss/postcss)",
+      "Bash(npm run build)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(npm install nodemailer @types/nodemailer)"
+    ]
+  }
+}
